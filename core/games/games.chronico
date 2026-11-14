@@ -8,6 +8,15 @@ DESC~
 
 CONTENT~
 	GAMECARD~
+		Succumb (Pre-Alpha);
+		A game about losing control.;
+		Instructions: Click the deck to draw a hand of bets.
+		 Drag your chips onto a bet.
+		 Click on the bet for a chance to multiply or lose your chips.;
+		img/game_icons/Succumb.png;
+		games/succumb/Succumb.html;
+	~
+	GAMECARD~
 		Little Jumps;
 		Play as a little jumper who desperately wants to avoid the black bars falling from the sky.
 		 Collect hearts to regenerate health lost from collisions.
