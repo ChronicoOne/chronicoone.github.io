@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1794727304|11427896425';
+const CACHE_VERSION = '1796517144|1070866274';
 /** @type {string} */
 const CACHE_PREFIX = 'Succumb-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
